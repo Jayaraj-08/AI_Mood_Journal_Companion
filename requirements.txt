@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pymongo
+pyjwt
+pwdlib[argon2]
+pydantic
+pydantic-settings
+email-validator
+httpx
