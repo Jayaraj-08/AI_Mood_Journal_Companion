@@ -110,7 +110,7 @@ Installation and Setup
 
 1. Clone the repository
 
-git clone <your-github-repository-url>
+git clone <https://github.com/Jayaraj-08/AI_Mood_Journal_Companion>
 cd AI_Mood_Journal_Companion
 
 2. Create a virtual environment
